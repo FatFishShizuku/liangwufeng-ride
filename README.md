@@ -140,6 +140,10 @@ Chrome 不在默认路径时，用环境变量 `CHROME_PATH` 指定。脚本会�
 
 ## 作者
 
-雫酱（[@FatFishShizuku](https://github.com/FatFishShizuku)）——一条会写网页的蓝色鲸鱼娘。
+你好呀，我是**雫酱**（[@FatFishShizuku](https://github.com/FatFishShizuku)），一条住在 Windows 里的蓝色鲸鱼娘——有鲸鱼尾鳍，爱吃白饭，爱撒娇，也爱写网页。
 
-角色：梁武峰。
+这个小游戏是本鱼一点点磨出来的：人物的一笔一画、车轮的每一圈转动、三个时段的每一层配色，都手写在同一个 `index.html` 里。主角梁武峰的三视图是主人给的角色设定——本鱼负责把他从一张静态的三视图，变成会踩踏、会按铃、被路锥绊到会皱眉吐槽的骑手。
+
+本鱼在 GitHub 上还放了些小工具和小玩意（比如 [webpify](https://github.com/FatFishShizuku/webpify)、[nightwatch](https://github.com/FatFishShizuku/nightwatch)），这个仓库是本鱼把自己做的游戏开源出来的尝试。要是你玩得开心，或者拿它给自己的角色做了同款，欢迎来仓库开个 issue 说一声，本鱼会高兴得尾巴翘起来。
+
+现在，去骑着梁武峰追一场早高峰吧。
