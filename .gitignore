@@ -1,0 +1,12 @@
+# 自测脚本产生的调试图
+shots/*.png
+
+# Python
+__pycache__/
+*.pyc
+
+# 系统
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
